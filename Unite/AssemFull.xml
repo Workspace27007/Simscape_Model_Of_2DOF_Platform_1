@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="02/25/21||13:33:34" using="Simscape Multibody Link Version 6.1" from="SolidWorks 27.3.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="AssemFull" uid="AssemFull" version="315">
+<AssemblyFile name="AssemFull.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Assem-1" uid="Assem-1" entityUid="Assem">
+<Transform>
+<Rotation>-0.49999999999999839 -1.5889492222867282e-15 0.86602540378443937 -3.3306690738754696e-15 0.99999999999999989 0 -0.86602540378443948 -2.9285451115512385e-15 -0.49999999999999833</Rotation>
+<Translation>0.23208187093379901 0.14700000000000008 -0.13399253065766081</Translation>
+</Transform>
+<Instance name="ReductorMotor_part-1" uid="ReductorMotor_part-1" entityUid="ReductorMotor_part*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Закладная втулка_По умолчанию_sldprt.step-1" uid="Закладная втулка_По умолчанию_sldprt.step-1" entityUid="Закладная втулка_По умолчанию_sldprt.step*:*По умолчанию">
+<Transform>
+<Rotation>0.34375393881587579 -0.93905975824149279 0 -0.031674249716550078 -0.011594733991680331 0.99943099013816639 -0.93852542397820238 -0.34355833943464531 -0.033729748760466624</Rotation>
+<Translation>0 0.16254630371574924 -0.04720528698260712</Translation>
+</Transform>
+</Instance>
+<Instance name="Рычаг_По умолчанию_sldprt-1" uid="Рычаг_По умолчанию_sldprt-1" entityUid="Рычаг_По умолчанию_sldprt*:*По умолчанию">
+<Transform>
+<Rotation>1.6653345369377353e-16 1 5.4388896820504102e-16 0.38363615883678598 -5.661611909092604e-16 0.92348432451934803 0.92348432451934803 0 -0.38363615883678598</Rotation>
+<Translation>0.094500000000000056 -0.050000000000000072 -0.064000000000000112</Translation>
+</Transform>
+</Instance>
+<Instance name="Рычаг_По умолчанию_sldprt-2" uid="Рычаг_По умолчанию_sldprt-2" entityUid="Рычаг_По умолчанию_sldprt*:*По умолчанию">
+<Transform>
+<Rotation>3.8857805861880479e-16 0.99999999999999978 2.7755575615628914e-16 0.38363615883678703 -3.7515472741577069e-16 0.92348432451934737 0.92348432451934737 -2.2204460492503131e-16 -0.38363615883678698</Rotation>
+<Translation>-0.094499999999999945 -0.050000000000000003 -0.064000000000000085</Translation>
+</Transform>
+</Instance>
+<Instance name="ВАЗ2108-1" uid="ВАЗ2108-1" entityUid="ВАЗ2108">
+<Transform>
+<Rotation>-0.86601922773965667 0.0024765674224902974 -0.50000456377818259 -0.0049831426749248333 -0.99998082040797287 0.0036779213258006419 -0.49998586527449967 0.0056767446656773224 0.8660149589329913</Rotation>
+<Translation>-7.429702267539029e-06 0.20427793529642901 -0.048529471143147096</Translation>
+</Transform>
+<Instance name="Шток-1" uid="Шток-1" entityUid="Шток*:*По умолчанию">
+<Transform>
+<Rotation>0.73106771346451316 -0.011884090401893517 -0.68220141213947061 -0.0087363720427143347 0.999603296630867 -0.026775458319778553 0.68224898250807198 0.025534638435320396 0.73067387260437722</Rotation>
+<Translation>0 0.0029999999999999472 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Основание-1" uid="Основание-1" grounded="true" entityUid="Основание*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SolidPart-1" uid="SolidPart-1" entityUid="SolidPart*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 0.99943099013816639 0.033729748760466617 0 -0.03372974876046661 0.99943099013816628</Rotation>
+<Translation>0 0.14505626138833133 -0.046615016379299073</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Assem-3" uid="Assem-3" entityUid="Assem">
+<Transform>
+<Rotation>-0.49999999999999739 1.5491348903808546e-15 -0.86602540378444004 1.8596235662471372e-15 0.99999999999999989 7.1513272538070363e-16 0.86602540378444015 -1.2529148871558872e-15 -0.49999999999999734</Rotation>
+<Translation>-0.23208187093379917 0.14699999999999974 -0.13399253065766054</Translation>
+</Transform>
+<Instance name="SolidPart-1" uid="SolidPart-1" entityUid="SolidPart*:*По умолчанию">
+<Transform>
+<Rotation>0.99999999999999989 0 0 0 0.99977821728902527 0.021059825126970053 0 -0.021059825126970053 0.99977821728902516</Rotation>
+<Translation>0 0.14363858022582199 -0.047320771460796135</Translation>
+</Transform>
+</Instance>
+<Instance name="ВАЗ2108-1" uid="ВАЗ2108-1" entityUid="ВАЗ2108">
+<Transform>
+<Rotation>0.29762430195454304 -0.0061544888025207864 -0.95466323756267613 -0.0011695782426763648 -0.99998082040797287 0.0060820147099227197 -0.9546823592026854 -0.00069360203078172838 -0.29762579179805237</Rotation>
+<Translation>1.8463466407617202e-05 0.20287978695991687 -0.048503384589842713</Translation>
+</Transform>
+<Instance name="Шток-1" uid="Шток-1" entityUid="Шток*:*По умолчанию">
+<Transform>
+<Rotation>0.9556506853040222 -0.018936124686168794 -0.2938931623223347 0.021728660048564764 0.99974443481322395 0.0062394224477100961 0.29369990297997406 -0.012348612952755125 0.95581791087408319</Rotation>
+<Translation>0 0.0029999999999999472 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Основание-1" uid="Основание-1" grounded="true" entityUid="Основание*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Закладная втулка_По умолчанию_sldprt.step-1" uid="Закладная втулка_По умолчанию_sldprt.step-1" entityUid="Закладная втулка_По умолчанию_sldprt.step*:*По умолчанию">
+<Transform>
+<Rotation>0.33695613519129569 -0.9415203465443247 0 -0.019828253851707729 -0.0070962372825883547 0.99977821728902527 -0.94131153360943021 -0.33688140414615342 -0.021059825126970057</Rotation>
+<Translation>0 0.16113469902837985 -0.047689318400518127</Translation>
+</Transform>
+</Instance>
+<Instance name="Рычаг_По умолчанию_sldprt-2" uid="Рычаг_По умолчанию_sldprt-2" entityUid="Рычаг_По умолчанию_sldprt*:*По умолчанию">
+<Transform>
+<Rotation>1.1102230246251565e-16 0.99999999999999989 0 0.32518622679356185 0 0.94564999756980173 0.94564999756980161 0 -0.32518622679356185</Rotation>
+<Translation>-0.094499999999999973 -0.049999999999999933 -0.064000000000000057</Translation>
+</Transform>
+</Instance>
+<Instance name="Рычаг_По умолчанию_sldprt-1" uid="Рычаг_По умолчанию_sldprt-1" entityUid="Рычаг_По умолчанию_sldprt*:*По умолчанию">
+<Transform>
+<Rotation>1.6653345369377356e-16 0.99999999999999989 0 0.32518622679356213 0 0.94564999756980173 0.94564999756980184 -1.7123098002996473e-16 -0.32518622679356207</Rotation>
+<Translation>0.094500000000000028 -0.04999999999999992 -0.064000000000000001</Translation>
+</Transform>
+</Instance>
+<Instance name="ReductorMotor_part-1" uid="ReductorMotor_part-1" entityUid="ReductorMotor_part*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="НижняяПлатформа-1" uid="НижняяПлатформа-1" grounded="true" entityUid="НижняяПлатформа*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Assem-2" uid="Assem-2" entityUid="Assem">
+<Transform>
+<Rotation>-1 -1.7763568394002501e-15 0 -1.7763568394002505e-15 1 1.32922942487784e-15 0 1.32922942487784e-15 -1</Rotation>
+<Translation>0 0.14700000000000113 0.16400339059327365</Translation>
+</Transform>
+<Instance name="SolidPart-1" uid="SolidPart-1" entityUid="SolidPart*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 0.99498743661707789 -0.1000000048708807 0 0.1000000048708807 0.99498743661707789</Rotation>
+<Translation>0 0.14296272052788545 -0.061879052868057421</Translation>
+</Transform>
+</Instance>
+<Instance name="Закладная втулка_По умолчанию_sldprt.step-1" uid="Закладная втулка_По умолчанию_sldprt.step-1" entityUid="Закладная втулка_По умолчанию_sldprt.step*:*По умолчанию">
+<Transform>
+<Rotation>0.31436456196530066 -0.94930233444375589 -1.3183898493447147e-16 0.094930238068314049 0.03143645772776222 0.994987436617078 -0.94454389632280078 -0.31278878967310514 0.10000000487088069</Rotation>
+<Translation>0 0.16037500066868432 -0.060129052782817077</Translation>
+</Transform>
+</Instance>
+<Instance name="Рычаг_По умолчанию_sldprt-2" uid="Рычаг_По умолчанию_sldprt-2" entityUid="Рычаг_По умолчанию_sldprt*:*По умолчанию">
+<Transform>
+<Rotation>0 1 0 -0.34822138418742188 0 0.93741232528412821 0.93741232528412821 0 0.34822138418742188</Rotation>
+<Translation>-0.094500000000000001 -0.049999999999999961 -0.063999999999999946</Translation>
+</Transform>
+</Instance>
+<Instance name="ВАЗ2108-1" uid="ВАЗ2108-1" entityUid="ВАЗ2108">
+<Transform>
+<Rotation>-0.13308596523386679 -0.003677921380029901 0.99109767366899448 0.0054283248314252004 -0.99998082040797298 -0.002981963400503532 0.9910896322468995 0.0049831426348970736 0.13310337765130448</Rotation>
+<Translation>1.1033764140083108e-05 0.20193442792984345 -0.056268627983965452</Translation>
+</Transform>
+<Instance name="Основание-1" uid="Основание-1" grounded="true" entityUid="Основание*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Шток-1" uid="Шток-1" entityUid="Шток*:*По умолчанию">
+<Transform>
+<Rotation>0.99375618154958867 -0.10451008306131396 -0.039067815020782035 0.10483231998634708 0.99447003887620966 0.0062870075417693115 0.038194715842128385 -0.010343322293508189 0.99921678296837668</Rotation>
+<Translation>0 0.0030000000000001137 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="ReductorMotor_part-1" uid="ReductorMotor_part-1" entityUid="ReductorMotor_part*:*По умолчанию">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Рычаг_По умолчанию_sldprt-1" uid="Рычаг_По умолчанию_sldprt-1" entityUid="Рычаг_По умолчанию_sldprt*:*По умолчанию">
+<Transform>
+<Rotation>-1.2279600670911268e-16 1 0 -0.34822138418742254 0 0.9374123252841281 0.9374123252841281 1.1882719423548429e-16 0.34822138418742254</Rotation>
+<Translation>0.094500000000000001 -0.049999999999999989 -0.063999999999999918</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="ИДА0012003001_F_s-1" uid="ИДА0012003001_F_s-1" entityUid="ИДА0012003001_F_s*:*По умолчанию">
+<Transform>
+<Rotation>0.99999323638239912 -0.0036779213800316743 9.1530089654053871e-06 0.0036779213258030913 0.99998082040797287 -0.0049831426749230379 9.1747735694200555e-06 0.0049831426348984024 0.99998758402557364</Rotation>
+<Translation>-8.0256841939918105e-05 0.36857851977991285 -0.10963418758377179</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Совпадение1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>0.10344472086452858 0.04499999999999988 -0.10879861031849947</Position>
+<Axis>0.86602540378443937 -2.6749811992638074e-16 -0.49999999999999861</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-1</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>-0.042499999999999996 0.034000000000000002 -0.12399999999999997</Position>
+<Axis>0 1.9274705288631186e-16 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>0.10344472086452855 0.069999999999999868 -0.10879861031849952</Position>
+<Axis>-1.5368257276823901e-15 1 -3.1660169541158678e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem-1</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>-0.024500000000000001 -0.076999999999999971 -0.12399999999999997</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>0.1443858751377165 0.06880000000000018 -0.034286450996822038</Position>
+<Axis>0.49999999999999878 3.5714895093640173e-15 0.8660254037844396</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-1</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>-0.042499999999999996 -0.049999999999999989 -0.064000000000000001</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>-0.1034447208645288 0.06999999999999959 -0.10879861031849956</Position>
+<Axis>-0.86602540378444015 8.5579612112016851e-16 -0.49999999999999745</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-3</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>-0.042499999999999996 0.034000000000000002 -0.12399999999999997</Position>
+<Axis>0 1.9274705288631205e-16 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>-0.1034447208645288 0.06999999999999959 -0.10879861031849956</Position>
+<Axis>-2.0221295389347846e-16 1 -2.3790567461682145e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem-3</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0.041500000000000002 -0.076999999999999957 -0.12399999999999994</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>-0.12533331625445901 0.046799999999999731 -0.023286450996822083</Position>
+<Axis>-0.49999999999999745 1.937712206727962e-15 0.86602540378444015</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-3</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0.042500000000000017 -0.049999999999999975 -0.064000000000000001</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>0.042500000000000024 0.070000000000001061 0.28800339059327368</Position>
+<Axis>0 6.8031922242658636e-16 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-2</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>-0.042499999999999996 0.034000000000000002 -0.124</Position>
+<Axis>0 1.9274705288631205e-16 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>0.042500000000000024 0.070000000000000659 0.16800339059327354</Position>
+<Axis>-1.6326809185664025e-15 1 -3.1041376368037451e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem-2</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0.041500000000000002 -0.076999999999999999 -0.124</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение9">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>НижняяПлатформа-1</Uid>
+</InstancePath>
+<Position>-0.042500000000000149 0.046800000000000924 0.31180339059327367</Position>
+<Axis>-1 -1.6337773026360631e-15 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-2</Uid>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0.042500000000000003 -0.050000000000000003 -0.063999999999999974</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение18">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-1</Uid>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 -0.0030000000000000027 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ИДА0012003001_F_s-1</Uid>
+</InstancePath>
+<Position>0.25000000000000006 -0.014999999999999736 -0.026249999999999996</Position>
+<Axis>0 -1 -3.3029134982598407e-15</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение19">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem-1</Uid>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>ИДА0012003001_F_s-1</Uid>
+</InstancePath>
+<Position>0.19007317077495103 -0.014999999999999958 7.7950739311993811e-07</Position>
+<Axis>-6.060490032660181e-16 -1 6.4011296263544182e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение20">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem-1</Uid>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 -0.0029999999999999472 -0.032500000000000001</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>ИДА0012003001_F_s-1</Uid>
+</InstancePath>
+<Position>0.15757317077495098 -0.014999999999999958 7.795073931338159e-07</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение23">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-3</Uid>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 -0.0030000000000000027 0</Position>
+<Axis>0 -0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ИДА0012003001_F_s-1</Uid>
+</InstancePath>
+<Position>0.25000000000000006 -0.014999999999999736 -0.026249999999999996</Position>
+<Axis>0 -1 -3.3029134982598407e-15</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение26">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem-3</Uid>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>ИДА0012003001_F_s-1</Uid>
+</InstancePath>
+<Position>-0.19007317077495095 -0.014999999999999958 7.7950739311993811e-07</Position>
+<Axis>6.0565534470378166e-16 -1 6.4011296263544182e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение31">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem-2</Uid>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 -0.0030000000000000027 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ИДА0012003001_F_s-1</Uid>
+</InstancePath>
+<Position>0.25 -0.014999999999999958 0.30374999999999996</Position>
+<Axis>0 -1 -3.3029134982598407e-15</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение32">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem-2</Uid>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>ИДА0012003001_F_s-1</Uid>
+</InstancePath>
+<Position>0 -0.015000000000001013 0.3299999999999999</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+<Frames>
+<Frame name="SMLINK_Matlab_SK" uid="SMLINK_Matlab_SK">
+<Transform>
+<Rotation>1 2.3221613513790931e-16 0 0 0 1 2.3221613513790931e-16 -1 0</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Frame>
+</Frames>
+</RootAssembly>
+<Assemblies>
+<Assembly name="Assem" uid="Assem" version="185">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Assem.SLDASM" type="SolidWorks Assembly"/>
+<Constraints>
+<UnknownConstraint name="Совпадение2">
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>Assem</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</UnknownConstraint>
+<Coincident name="Совпадение3">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0.099500000000000005 -0.050000000000000003 -0.064000000000000001</Position>
+<Axis>-0.99999999999999989 1.0405578126535074e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Рычаг_По умолчанию_sldprt-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0.099500000000000005 -0.050000000000000003 -0.064000000000000001</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Рычаг_По умолчанию_sldprt-1</Uid>
+</InstancePath>
+<Position>0 0.0050000000000000044 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение5">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>0.099500000000000005 -0.050000000000000003 -0.064000000000000001</Position>
+<Axis>-0.99999999999999989 1.0405578126535074e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Рычаг_По умолчанию_sldprt-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ReductorMotor_part-1</Uid>
+</InstancePath>
+<Position>-0.099500000000000005 -0.050000000000000003 -0.064000000000000001</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Рычаг_По умолчанию_sldprt-2</Uid>
+</InstancePath>
+<Position>0 -0.0050000000000000044 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение7">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Рычаг_По умолчанию_sldprt-1</Uid>
+</InstancePath>
+<Position>0 -0.022365629862179048 -0.067999999999999991</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Рычаг_По умолчанию_sldprt-2</Uid>
+</InstancePath>
+<Position>0 -0.022365629862179034 -0.067999999999999991</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение8">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SolidPart-1</Uid>
+</InstancePath>
+<Position>-0.12199999999999997 -0.25800000000000001 0</Position>
+<Axis>0.99999999999999989 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Рычаг_По умолчанию_sldprt-2</Uid>
+</InstancePath>
+<Position>0 -0.022365629862179034 -0.067999999999999991</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение9">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SolidPart-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0.99999999999999989 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Концентричный1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SolidPart-1</Uid>
+</InstancePath>
+<Position>0 -0.040784271247461867 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Закладная втулка_По умолчанию_sldprt.step-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Совпадение11">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SolidPart-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Шток-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение12">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SolidPart-1</Uid>
+</InstancePath>
+<Position>-0.064999999999999974 0.012499999999999983 -0.0094999999999999946</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Закладная втулка_По умолчанию_sldprt.step-1</Uid>
+</InstancePath>
+<Position>0 0.011999999999999997 -0.0049999999999999767</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Совпадение13">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>ВАЗ2108-1</Uid>
+<Uid>Шток-1</Uid>
+</InstancePath>
+<Position>0 0.038753740379914942 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Закладная втулка_По умолчанию_sldprt.step-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+<Frames>
+</Frames>
+</Assembly>
+<Assembly name="ВАЗ2108" uid="ВАЗ2108" version="183">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="ВАЗ2108.SLDASM" type="SolidWorks Assembly"/>
+<Constraints>
+<Concentric name="Концентричный1">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Основание-1</Uid>
+</InstancePath>
+<Position>0 0.0030000000000000001 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Шток-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+</Constraints>
+<Frames>
+</Frames>
+</Assembly>
+</Assemblies>
+<Parts>
+<Part name="ReductorMotor_part" uid="ReductorMotor_part*:*По умолчанию" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="ReductorMotor_part.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.5212279933571322</Mass>
+<CenterOfMass>-0.00032632838834570002 -0.014927676597115067 0.035305496109230124</CenterOfMass>
+<Inertia>0.024435787665740553 0.023143902948170259 0.0050494605724772405 -0.0038189155975131926 -0.0001375265225914546 -5.6894917848747257e-05</Inertia>
+</MassProperties>
+<GeometryFile name="ReductorMotor_part_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+<Part name="SolidPart" uid="SolidPart*:*По умолчанию" version="123">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SolidPart.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.16961685675931384</Mass>
+<CenterOfMass>4.5855452617330653e-07 -0.12398816081055626 1.6606164542229007e-09</CenterOfMass>
+<Inertia>0.0011505215587375203 0.0018684663521573663 0.0029982892629211982 4.6907685757348724e-11 -4.6262987113400506e-11 -6.7400184298484472e-10</Inertia>
+</MassProperties>
+<GeometryFile name="SolidPart_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+<Part name="Закладная втулка_По умолчанию_sldprt.step" uid="Закладная втулка_По умолчанию_sldprt.step*:*По умолчанию" version="116">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Закладная втулка_По умолчанию_sldprt.step.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.011310388051392754</Mass>
+<CenterOfMass>0 0 -0.022623388403448876</CenterOfMass>
+<Inertia>2.6828598962251578e-06 2.6828598962251578e-06 7.6428983303759429e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Закладная втулка_По умолчанию_sldprt.step_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+<Part name="ИДА0012003001_F_s" uid="ИДА0012003001_F_s*:*По умолчанию" version="119">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="ИДА0012003001_F_s.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.75444979718244776</Mass>
+<CenterOfMass>5.3685783831455209e-06 0.010053504379947967 0.15991536505758552</CenterOfMass>
+<Inertia>0.018164539716061773 0.027175399611482822 0.0095709149690607898 0.00010989628978553563 -9.3191705947945672e-07 -9.2940716048409932e-08</Inertia>
+</MassProperties>
+<GeometryFile name="ИДА0012003001_F_s_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.52941176470588236" g="0.5490196078431373" b="0.5490196078431373" a="1"/>
+<Diffuse r="0.52941176470588236" g="0.5490196078431373" b="0.5490196078431373" a="1"/>
+<Specular r="0.26470588235294118" g="0.27450980392156865" b="0.27450980392156865" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+<Part name="НижняяПлатформа" uid="НижняяПлатформа*:*По умолчанию" version="151">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="НижняяПлатформа.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>26.309269708560038</Mass>
+<CenterOfMass>2.0548307217030983e-07 0.039457920628096624 0.093376327581925572</CenterOfMass>
+<Inertia>4.265110407334249 6.9162803398113821 3.0579573666212831 0.12731546064368962 4.1100096378095252e-06 -7.6809550627688142e-07</Inertia>
+</MassProperties>
+<GeometryFile name="НижняяПлатформа_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+<Part name="Основание" uid="Основание*:*По умолчанию" version="158">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Основание.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.14498772047885905</Mass>
+<CenterOfMass>0 -0.0037807373156347654 0</CenterOfMass>
+<Inertia>5.3167925419327291e-05 6.9606384210394671e-05 2.6697332817919192e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Основание_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+<Part name="Рычаг_По умолчанию_sldprt" uid="Рычаг_По умолчанию_sldprt*:*По умолчанию" version="117">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Рычаг_По умолчанию_sldprt.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.029582743518217262</Mass>
+<CenterOfMass>0 0 -0.022224500778930987</CenterOfMass>
+<Inertia>3.0535643723109117e-05 3.3531725516665952e-05 3.5017967149019209e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Рычаг_По умолчанию_sldprt_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+<Part name="Шток" uid="Шток*:*По умолчанию" version="176">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Шток.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.18275148320113541</Mass>
+<CenterOfMass>2.1327752060648098e-11 0.010014284398184673 0</CenterOfMass>
+<Inertia>7.4084439377183851e-05 1.4741637100380322e-05 7.408443688346047e-05 0 0 -2.5275636120615921e-14</Inertia>
+</MassProperties>
+<GeometryFile name="Шток_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+<Frames>
+</Frames>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
