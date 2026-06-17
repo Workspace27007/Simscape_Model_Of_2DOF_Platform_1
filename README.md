@@ -1,0 +1,2 @@
+# Simscape_Model_Of_2DOF_Platform_1
+Simscape
